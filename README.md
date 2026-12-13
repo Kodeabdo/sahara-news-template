@@ -1,4 +1,4 @@
-# sahara-news-template
+# Arabic News Template
 
 A free, multilingual, mobile-first news website template with Arabic right-to-left support, dark mode and Arabic-aware search. No build tools: open `index.html` and it works.
 
